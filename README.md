@@ -54,7 +54,7 @@ I build with Python and JavaScript, explore machine learning and AI automation, 
 ## ⚔️ Character Status
 
 <div align="center">
-  <img src="./assets/status.svg" width="100%" alt="Character status card: skills and profile" />
+  <img src="./assets/status_skill.svg" width="100%" alt="Character status card: skills and profile" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -100,8 +100,6 @@ I build with Python and JavaScript, explore machine learning and AI automation, 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vincchris&border_radius=16&background=FFF8F0&border=E7C9E8&ring=FF8FB3&fire=FF8FB3&currStreakNum=B565A7&currStreakLabel=B565A7&sideNums=B565A7&sideLabels=6B4F7A&dates=9A86C9" alt="GitHub streak" />
 
 <br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=vincchris&theme=flat&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies" />
 
 <br/>
 
